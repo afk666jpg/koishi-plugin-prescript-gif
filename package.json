@@ -1,0 +1,81 @@
+{
+  "name": "koishi-plugin-prescript-gif",
+  "version": "1.0.0",
+  "description": "Index Prescript-style pixel text-scramble decoding GIF generator for Koishi",
+  "type": "module",
+  "main": "./lib/index.cjs",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "LICENSE",
+    "NOTICE-DejaVu.txt",
+    "README.md"
+  ],
+  "author": "afk666jpg <307181091+afk666jpg@users.noreply.github.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/afk666jpg/koishi-plugin-prescript-gif#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afk666jpg/koishi-plugin-prescript-gif.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afk666jpg/koishi-plugin-prescript-gif/issues"
+  },
+  "keywords": [
+    "koishi",
+    "koishi-plugin",
+    "plugin",
+    "chatbot",
+    "gif",
+    "pixel",
+    "scramble",
+    "prescript",
+    "library-of-ruina",
+    "食指指令"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "omggif": "^1.0.10"
+  },
+  "peerDependencies": {
+    "koishi": "^4.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.16.2",
+    "@types/omggif": "^1.0.4",
+    "esbuild": "^0.25.0",
+    "koishi": "^4.18.10",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "koishi": {
+    "description": {
+      "zh": "食指指令风格的像素乱码滚动解码 GIF 生成器，纯本地零依赖渲染，支持自定义文字、装饰符、节奏与画布尺寸",
+      "en": "Index Prescript-style pixel text-scramble decoding GIF generator for Koishi with zero external rendering dependencies"
+    },
+    "service": {
+      "implements": [
+        "prescriptGif"
+      ],
+      "optional": [
+        "yesimbot"
+      ]
+    }
+  }
+}
