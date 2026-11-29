@@ -1,6 +1,6 @@
 {
   "name": "koishi-plugin-prescript-gif",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Index Prescript-style pixel text-scramble decoding GIF generator for Koishi",
   "type": "module",
   "main": "./lib/index.cjs",
@@ -38,7 +38,10 @@
     "scramble",
     "prescript",
     "library-of-ruina",
-    "食指指令"
+    "食指指令",
+    "meme",
+    "表情包",
+    "趣味交互"
   ],
   "publishConfig": {
     "access": "public",
@@ -65,6 +68,7 @@
     "vitest": "^3.2.4"
   },
   "koishi": {
+    "category": "meme",
     "description": {
       "zh": "食指指令风格的像素乱码滚动解码 GIF 生成器，纯本地零依赖渲染，支持自定义文字、装饰符、节奏与画布尺寸",
       "en": "Index Prescript-style pixel text-scramble decoding GIF generator for Koishi with zero external rendering dependencies"
