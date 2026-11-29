@@ -8,122 +8,21 @@
       name="description"
       content="《废墟图书馆》食指指令（Index Prescript）终端机风格像素乱码滚动解码 GIF 在线生成器，纯浏览器本地渲染，支持自定义参数与一键保存。"
     />
-    <link
-      rel="icon"
-      type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060910' stroke='%23dfc070' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='11.5' fill='none' stroke='%23dfc070' stroke-width='1.2' opacity='.8'/%3E%3Cpath d='M16 4.5 L18.4 13.5 L20.5 14.8 L20.5 22 L11.5 22 L11.5 16 L13.8 14 Z' fill='%23f7f9fc' stroke='%231f6ef1' stroke-width='1.2'/%3E%3Ccircle cx='16' cy='4' r='1.5' fill='%2395ffff'/%3E%3C/svg%3E"
-    />
+    <link rel="icon" type="image/png" href="./index-logo.png" />
     <link rel="stylesheet" href="./styles.css" />
     <script defer src="./app.js"></script>
   </head>
   <body>
-    <svg class="svg-defs" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id="index-gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#f4df9e" />
-          <stop offset="50%" stop-color="#dfc070" />
-          <stop offset="100%" stop-color="#b68c3a" />
-        </linearGradient>
-        <linearGradient id="index-petal-grad" x1="50%" y1="0%" x2="50%" y2="100%">
-          <stop offset="0%" stop-color="#95ffff" stop-opacity="0.95" />
-          <stop offset="55%" stop-color="#1f6ef1" stop-opacity="0.92" />
-          <stop offset="100%" stop-color="#0d2f7a" stop-opacity="0.95" />
-        </linearGradient>
-        <linearGradient id="index-finger-grad" x1="50%" y1="0%" x2="50%" y2="100%">
-          <stop offset="0%" stop-color="#ffffff" />
-          <stop offset="68%" stop-color="#edf2fa" />
-          <stop offset="100%" stop-color="#cfd8e8" />
-        </linearGradient>
-      </defs>
-      <symbol id="index-emblem" viewBox="0 0 120 120">
-        <!-- Outer sacred concentric rings -->
-        <circle cx="60" cy="60" r="54" fill="none" stroke="url(#index-gold-grad)" stroke-width="2" />
-        <circle
-          cx="60"
-          cy="60"
-          r="48.5"
-          fill="none"
-          stroke="url(#index-gold-grad)"
-          stroke-width="1"
-          stroke-dasharray="4 3"
-          opacity="0.82"
-        />
-        <!-- Cardinal ceremony ticks -->
-        <line x1="60" y1="2.5" x2="60" y2="9.5" stroke="#f4df9e" stroke-width="1.8" />
-        <line x1="60" y1="110.5" x2="60" y2="117.5" stroke="#f4df9e" stroke-width="1.8" />
-        <line x1="2.5" y1="60" x2="9.5" y2="60" stroke="#f4df9e" stroke-width="1.8" />
-        <line x1="110.5" y1="60" x2="117.5" y2="60" stroke="#f4df9e" stroke-width="1.8" />
-
-        <!-- Lower-left sweeping crescent moon -->
-        <path
-          d="M 27 36 A 40 40 0 1 0 88 89 A 33 33 0 1 1 27 36 Z"
-          fill="url(#index-gold-grad)"
-          opacity="0.92"
-        />
-
-        <!-- Stylized monkshood / wolfsbane hood petals behind hand -->
-        <path
-          d="M 60 39 C 47 45 36 58 37 74 C 44 68 51 66 60 66 C 69 66 76 68 83 74 C 84 58 73 45 60 39 Z"
-          fill="url(#index-petal-grad)"
-          stroke="#95ffff"
-          stroke-width="1.1"
-        />
-        <path
-          d="M 38 76 C 35 84 40 92 49 95 C 51 87 55 82 60 81 C 65 82 69 87 71 95 C 80 92 85 84 82 76 C 74 73 66 72 60 72 C 54 72 46 73 38 76 Z"
-          fill="#184fc4"
-          stroke="#95ffff"
-          stroke-width="0.9"
-          opacity="0.9"
-        />
-
-        <!-- Raised blade-tipped Index finger & stylized hand -->
-        <path
-          d="M 60 15
-             L 64.4 33
-             L 64.4 55
-             L 70.5 55.8
-             C 73 56.2 74.5 58 74.5 60.5
-             L 74.5 76
-             C 74.5 84.5 69 91.5 67 96.5
-             L 67 104
-             L 53 104
-             L 53 96.5
-             C 51 92 46 86 45.5 77
-             L 43.2 66.5
-             C 42.6 63.5 45 61 48 61.5
-             L 52 62.5
-             L 52 57.5
-             C 52 55.8 53.5 54.5 55.6 54.5
-             L 55.6 33
-             Z"
-          fill="url(#index-finger-grad)"
-          stroke="url(#index-gold-grad)"
-          stroke-width="1.6"
-          stroke-linejoin="round"
-        />
-        <!-- Inner finger spine & knuckle lines -->
-        <line x1="60" y1="22" x2="60" y2="62" stroke="#1f6ef1" stroke-width="1.4" opacity="0.85" />
-        <path
-          d="M 55.5 61.5 L 65.5 61.5 M 56 67 L 70.5 67 M 56 72.5 L 70.5 72.5"
-          stroke="#9aa8c4"
-          stroke-width="1.2"
-          stroke-linecap="round"
-        />
-        <!-- 12-o'clock diamond star apex -->
-        <path d="M 60 6 L 63 11 L 60 16 L 57 11 Z" fill="#95ffff" stroke="#dfc070" stroke-width="0.8" />
-      </symbol>
-    </svg>
-
     <div class="bg-grid" aria-hidden="true"></div>
     <div class="emblem-watermark" aria-hidden="true">
-      <svg viewBox="0 0 120 120"><use href="#index-emblem"></use></svg>
+      <img src="./index-logo.png" alt="" decoding="async" />
     </div>
 
     <div class="app-shell">
       <header class="topbar">
         <div class="brand-main">
           <div class="brand-crest" aria-hidden="true">
-            <svg viewBox="0 0 120 120"><use href="#index-emblem"></use></svg>
+            <img src="./index-logo.png" alt="食指徽记" />
           </div>
           <div class="brand-block">
             <div class="brand-eyebrow-row">
@@ -168,9 +67,7 @@
 
             <div class="terminal-topbar">
               <div class="terminal-identity">
-                <svg class="terminal-emblem" viewBox="0 0 120 120" aria-hidden="true">
-                  <use href="#index-emblem"></use>
-                </svg>
+                <img class="terminal-emblem" src="./index-logo.png" alt="" />
                 <div class="terminal-title-meta">
                   <span class="terminal-serial">THE INDEX // UNIT-02</span>
                   <span class="terminal-model">PRESCRIPT RECEIVER &amp; ENCODER</span>
@@ -312,9 +209,7 @@
           <div class="card params-card">
             <div class="card-header">
               <div class="card-title-group">
-                <svg class="panel-emblem" viewBox="0 0 120 120" aria-hidden="true">
-                  <use href="#index-emblem"></use>
-                </svg>
+                <img class="panel-emblem" src="./index-logo.png" alt="" />
                 <h2>终端参数调节</h2>
               </div>
               <button type="button" id="btn-reset" class="btn-link">恢复默认</button>

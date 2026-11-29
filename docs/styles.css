@@ -46,14 +46,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-.svg-defs {
-  position: absolute;
-  width: 0;
-  height: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
 .bg-grid {
   position: fixed;
   inset: 0;
@@ -74,15 +66,16 @@ body {
   transform: translate(-50%, -50%);
   width: min(74vw, 720px);
   height: min(74vw, 720px);
-  opacity: 0.045;
+  opacity: 0.06;
   pointer-events: none;
   z-index: 0;
   filter: drop-shadow(0 0 28px rgba(31, 110, 241, 0.35));
 }
 
-.emblem-watermark svg {
+.emblem-watermark img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
   display: block;
 }
 
@@ -113,7 +106,7 @@ body {
   width: 72px;
   height: 72px;
   flex-shrink: 0;
-  padding: 6px;
+  padding: 3px;
   border-radius: 16px;
   background: radial-gradient(circle at 50% 42%, rgba(31, 110, 241, 0.28), rgba(8, 12, 22, 0.96));
   border: 1.5px solid var(--gold);
@@ -123,9 +116,10 @@ body {
     inset 0 0 14px rgba(149, 255, 255, 0.14);
 }
 
-.brand-crest svg {
+.brand-crest img {
   width: 100%;
   height: 100%;
+  object-fit: contain;
   display: block;
 }
 
@@ -291,9 +285,10 @@ body {
 }
 
 .terminal-emblem {
-  width: 30px;
-  height: 30px;
+  width: 34px;
+  height: 34px;
   flex-shrink: 0;
+  object-fit: contain;
   padding: 2px;
   border-radius: 7px;
   background: #0a101d;
@@ -790,9 +785,10 @@ body {
 }
 
 .panel-emblem {
-  width: 24px;
-  height: 24px;
+  width: 26px;
+  height: 26px;
   flex-shrink: 0;
+  object-fit: contain;
 }
 
 .card-header h2,
