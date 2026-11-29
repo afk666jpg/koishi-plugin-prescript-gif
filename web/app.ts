@@ -86,6 +86,8 @@ const els = {
 
 const bgButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-bg]"));
 const presetButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-preset]"));
+const terminalChassis = document.querySelector<HTMLElement>("#terminal-chassis");
+const terminalStatusText = document.querySelector<HTMLElement>("#terminal-status-text");
 
 let currentUrl: string | null = null;
 let lastText = DEFAULTS.text;
@@ -172,6 +174,13 @@ function syncDecorationState(): void {
 function setLoading(loading: boolean): void {
   els.previewLoading.hidden = !loading;
   els.previewStage.classList.toggle("is-loading", loading);
+  if (terminalChassis) {
+    terminalChassis.classList.toggle("is-decoding", loading);
+    if (loading) terminalChassis.classList.remove("is-error");
+  }
+  if (terminalStatusText && loading) {
+    terminalStatusText.textContent = "DECODING PRESCRIPT...";
+  }
 }
 
 function showError(message: string | null): void {
@@ -203,10 +212,23 @@ function handleRenderResponse(response: WorkerRenderResponse): void {
   setLoading(false);
 
   if (!response.ok) {
+    if (terminalChassis) {
+      terminalChassis.classList.remove("is-decoding");
+      terminalChassis.classList.add("is-error");
+    }
+    if (terminalStatusText) {
+      terminalStatusText.textContent = "SIGNAL ERROR";
+    }
     showError(response.error);
     return;
   }
 
+  if (terminalChassis) {
+    terminalChassis.classList.remove("is-decoding", "is-error");
+  }
+  if (terminalStatusText) {
+    terminalStatusText.textContent = "PRESCRIPT LOCKED";
+  }
   showError(null);
   const blob = new Blob([response.bytes], { type: "image/gif" });
   const nextUrl = URL.createObjectURL(blob);
@@ -387,7 +409,7 @@ function bindEvents(): void {
 
   for (const button of bgButtons) {
     button.addEventListener("click", () => {
-      const mode = button.dataset.bg ?? "light";
+      const mode = button.dataset.bg ?? "terminal";
       els.previewStage.dataset.bg = mode;
       for (const peer of bgButtons) {
         const active = peer === button;
