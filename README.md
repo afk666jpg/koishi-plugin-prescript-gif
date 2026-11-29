@@ -8,6 +8,8 @@
 
 为 [Koishi](https://koishi.chat/) 打造的**《废墟图书馆》食指指令（Index Prescript）风格像素乱码滚动解码 GIF 插件**。输入任意英文短语或指令文字，即可生成一段先以随机像素字符高速跳动扰动、随后逐字锁定为目标文本的透明背景像素动图。
 
+- 在线网页版（浏览器纯本地生成，无需安装）：https://afk666jpg.github.io/koishi-plugin-prescript-gif/
+
 ---
 
 ## 效果预览
